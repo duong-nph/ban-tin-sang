@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bản tin sáng</title>
+<style>
+  :root {
+    --bg: #f6f4ef; --surface: #fffefb; --text: #1f1f22; --muted: #6d6b66; --line: #e3dfd4;
+    --accent: #a8431c; --link: #1d5aa8; --hover: #efebe1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #131315; --surface: #1b1b1e; --text: #ebebee; --muted: #9b9aa3; --line: #2b2b30;
+      --accent: #e3825a; --link: #82b2ff; --hover: #26262b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.7 "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  header {
+    position: sticky; top: 0; z-index: 10; border-bottom: 1px solid var(--line);
+    background: color-mix(in srgb, var(--bg) 90%, transparent); backdrop-filter: blur(10px);
+  }
+  .bar { max-width: 1200px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .brand { margin-right: auto; line-height: 1.25; }
+  .brand b { display: block; font-size: 20px; letter-spacing: -.01em; }
+  .brand span { font-size: 14px; color: var(--muted); }
+  button, select {
+    font: inherit; font-size: 15px; color: var(--text); background: var(--surface);
+    border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; cursor: pointer;
+  }
+  button:hover:not(:disabled), select:hover { background: var(--hover); }
+  button:disabled { opacity: .4; cursor: default; }
+  button:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+  .layout { max-width: 1200px; margin: 0 auto; padding: 28px 20px 96px; display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 44px; }
+  aside nav { position: sticky; top: 92px; display: flex; flex-direction: column; gap: 2px; }
+  aside button { border: 0; background: none; text-align: left; padding: 7px 12px; border-radius: 8px; }
+  main { max-width: 780px; min-width: 0; }
+
+  .note { padding: 14px 18px; border: 1px dashed var(--line); border-radius: 12px; color: var(--muted); }
+  section {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+    padding: 6px 34px 22px; margin-bottom: 28px; scroll-margin-top: 92px;
+  }
+  h1 { font-size: 27px; line-height: 1.3; margin: 22px 0 8px; letter-spacing: -.01em; }
+  h2 {
+    font-size: 14px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted);
+    margin: 30px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line);
+  }
+  h3 { font-size: 20px; line-height: 1.4; margin: 26px 0 6px; }
+  h4 { font-size: 17px; margin: 18px 0 4px; }
+  p { margin: 8px 0; }
+  ul, ol { padding-left: 22px; margin: 8px 0; }
+  li { margin: 6px 0; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  strong { font-weight: 650; }
+  blockquote { margin: 12px 0; padding: 4px 16px; border-left: 3px solid var(--accent); color: var(--muted); }
+  code { font-size: .9em; background: var(--hover); padding: 1px 5px; border-radius: 4px; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 22px 0; }
+
+  @media (max-width: 880px) {
+    .layout { grid-template-columns: 1fr; gap: 16px; padding-top: 16px; }
+    aside nav { position: static; flex-direction: row; overflow-x: auto; padding-bottom: 4px; }
+    aside button { white-space: nowrap; border: 1px solid var(--line); background: var(--surface); }
+    section { padding: 4px 18px 18px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="brand"><b>Bản tin sáng</b><span id="dayTitle">—</span></div>
+    <button id="older" title="Ngày trước">← Ngày trước</button>
+    <select id="picker" aria-label="Chọn ngày"></select>
+    <button id="newer" title="Ngày sau">Ngày sau →</button>
+    <button id="today">Hôm nay</button>
+  </div>
+</header>
+<div class="layout">
+  <aside><nav id="toc" aria-label="Lĩnh vực"></nav></aside>
+  <main id="content"></main>
+</div>
+
+<script src="manifest.js"></script>
+<script>
+  const dates = window.NEWS_DATES || [];            // newest first, "YYYY-MM-DD"
+  const cache = {};
+  const $ = id => document.getElementById(id);
+  const isDate = s => /^\d{4}-\d{2}-\d{2}$/.test(s);
+  const WEEKDAYS = ['Chủ nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
+  let current = null;
+
+  function todayStr() {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  }
+  function longDate(s) {
+    const [y, m, d] = s.split('-').map(Number);
+    return `${WEEKDAYS[new Date(y, m - 1, d).getDay()]}, ${String(d).padStart(2, '0')}/${String(m).padStart(2, '0')}/${y}`;
+  }
+  const shortDate = s => s.split('-').reverse().join('/');
+
+  // ---- minimal Markdown → HTML (headings, lists, quotes, bold/italic, links) ----
+  const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  const inline = s => esc(s)
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g, '$1<em>$2</em>')
+    .replace(/(^|\s)_(?!\s)(.+?)_(?=$|[\s.,;:!?)])/g, '$1<em>$2</em>')
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+
+  function md(src) {
+    const out = [];
+    let para = [], list = null, m;
+    const flush = () => {
+      if (para.length) out.push(`<p>${inline(para.join(' '))}</p>`);
+      if (list) out.push(`<${list.tag}>${list.items.map(i => `<li>${inline(i)}</li>`).join('')}</${list.tag}>`);
+      para = []; list = null;
+    };
+    for (const line of src.split(/\r?\n/).map(l => l.trim())) {
+      if (!line) { flush(); continue; }
+      if ((m = line.match(/^(#{1,4})\s+(.*)$/))) { flush(); out.push(`<h${m[1].length}>${inline(m[2])}</h${m[1].length}>`); continue; }
+      if (/^(-{3,}|\*{3,})$/.test(line)) { flush(); out.push('<hr>'); continue; }
+      if ((m = line.match(/^([-*+]|\d+[.)])\s+(.*)$/))) {
+        const tag = /\d/.test(m[1]) ? 'ol' : 'ul';
+        if (para.length || (list && list.tag !== tag)) flush();
+        list = list || { tag, items: [] };
+        list.items.push(m[2]);
+        continue;
+      }
+      if ((m = line.match(/^>\s?(.*)$/))) { flush(); out.push(`<blockquote>${inline(m[1])}</blockquote>`); continue; }
+      if (list) { list.items[list.items.length - 1] += ' ' + line; continue; }
+      para.push(line);
+    }
+    flush();
+    return out.join('\n');
+  }
+
+  // ---- day loading: each YYYY/MM/DD/day.js calls window.__newsDay(date, sections) ----
+  window.__newsDay = (date, sections) => { cache[date] = sections; if (date === current) render(); };
+
+  function show(date, note = '') {
+    current = date;
+    if (location.hash.slice(1) !== date) location.hash = date;
+    $('dayTitle').textContent = longDate(date);
+    $('picker').value = dates.includes(date) ? date : '';
+    $('older').disabled = !dates.some(d => d < date);
+    $('newer').disabled = !dates.some(d => d > date);
+    $('content').dataset.note = note;
+    if (cache[date]) return render();
+    $('toc').innerHTML = '';
+    $('content').innerHTML = '<p class="note">Đang tải…</p>';
+    const s = document.createElement('script');
+    s.src = date.replaceAll('-', '/') + '/day.js';
+    s.onerror = () => { if (current === date) $('content').innerHTML = `<p class="note">Không có bản tin ngày ${shortDate(date)}.</p>`; };
+    document.head.append(s);
+  }
+
+  function render() {
+    const toc = $('toc'), main = $('content');
+    toc.innerHTML = '';
+    main.innerHTML = main.dataset.note ? `<p class="note">${esc(main.dataset.note)}</p>` : '';
+    for (const { file, md: text } of cache[current]) {
+      const sec = document.createElement('section');
+      sec.innerHTML = md(text);
+      main.append(sec);
+      const btn = document.createElement('button');
+      btn.textContent = (text.match(/^#\s+(.+)$/m) || [, file.replace(/\.md$/, '')])[1];
+      btn.onclick = () => sec.scrollIntoView({ behavior: 'smooth' });
+      toc.append(btn);
+    }
+    window.scrollTo(0, 0);
+  }
+
+  // ---- controls ----
+  const picker = $('picker');
+  let group = null;
+  for (const d of dates) {
+    const label = `Tháng ${d.slice(5, 7)}/${d.slice(0, 4)}`;
+    if (!group || group.label !== label) picker.append(group = Object.assign(document.createElement('optgroup'), { label }));
+    group.append(new Option(longDate(d), d));
+  }
+  picker.onchange = () => picker.value && show(picker.value);
+  $('older').onclick = () => show(dates.find(d => d < current));
+  $('newer').onclick = () => show([...dates].reverse().find(d => d > current));
+  $('today').onclick = () => openDefault();
+  window.addEventListener('hashchange', () => {
+    const h = decodeURIComponent(location.hash.slice(1));
+    if (isDate(h) && h !== current) show(h);
+  });
+
+  function openDefault() {
+    const t = todayStr();
+    if (dates.includes(t)) return show(t);
+    if (!dates.length) {
+      $('dayTitle').textContent = longDate(t);
+      $('content').innerHTML = '<p class="note">Chưa có bản tin nào. Bản tin đầu tiên sẽ xuất hiện sau lần tổng hợp buổi sáng kế tiếp.</p>';
+      return;
+    }
+    show(dates[0], `Bản tin hôm nay (${shortDate(t)}) chưa có — đang hiển thị bản tin mới nhất.`);
+  }
+
+  const h = decodeURIComponent(location.hash.slice(1));
+  isDate(h) ? show(h) : openDefault();
+</script>
+</body>
+</html>
