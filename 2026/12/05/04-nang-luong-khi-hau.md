@@ -2,22 +2,22 @@
 
 ## 🔴 Tin quan trọng
 
-### Dầu giảm hơn 2% dù Hormuz vẫn căng
-**Nguồn:** [The National](https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/) · [FinScans](https://finscans.com/news/2026/12/04/oil-prices-slide-toward-5-weekly-loss-as-demand-fears) — 04/12/2026
+### Dầu giảm gần 2,4% dù Iran tuyên bố thêm tàu dầu trúng thủy lôi ở Hormuz
+**Nguồn:** [FXStreet](https://www.fxstreet.com/news/wti-oil-sinks-as-inventory-build-drowns-out-strait-of-hormuz-risks-202612041908) · [Finscans](https://finscans.com/news/2026/12/04/oil-prices-slide-as-markets-dismiss-irans-unverified-tanker) · [OilPrice](https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html) — 04/12/2026
 
-Ngày 04/12, Brent giảm khoảng 2,21 USD (2,4%) xuống khoảng 90,73 USD/thùng; WTI giảm 1,97 USD xuống khoảng 82,39 USD (số liệu giá chủ yếu từ một nguồn, chưa xác nhận hoàn toàn). Nguyên nhân: tồn kho dầu thô và xăng dầu Mỹ tăng, nhu cầu Trung Quốc yếu và thị trường không tin các tuyên bố chưa kiểm chứng. Hai ngày trước giá từng vượt 96 USD; đỉnh năm là 118,03 USD ngày 29/04.
+Brent giảm khoảng 2,4% xuống quanh 90,7 USD/thùng, WTI còn khoảng 82,4 USD (một số nguồn ghi số cao hơn, nhiều khả năng ở thời điểm sớm hơn trong ngày). Lực đè giá là tồn kho dầu thô Mỹ tăng tuần thứ tư liên tiếp. Thị trường phớt lờ tuyên bố của Vệ binh Cách mạng Iran (IRGC) rằng ba tàu dầu trúng thủy lôi gần cảng Khasab, bán đảo Musandam của Oman, vì Reuters và AP không xác minh được.
 
-Lưu lượng tàu qua eo biển Hormuz trung bình 9 triệu thùng/ngày trong tuần tới 01/12, bằng khoảng 53% mức trước chiến tranh. IRGC (Iran) tuyên bố thêm 3 tàu dầu trúng mìn nhưng Reuters và AP không xác minh được.
+Brent đạt đỉnh giữa tuần 96,55 USD, giảm gần 20% trong tháng 11 theo MUFG, và từng gần 118 USD cuối tháng 10. Biên độ 52 tuần khoảng 59–119,5 USD. OPEC+ giữ nguyên mục tiêu sản lượng tháng 12. Các cuộc tấn công hạ tầng năng lượng vùng Vịnh, gồm cả Houthi nhắm vào Ả Rập Xê Út, vẫn leo thang; S&P Global ghi 106 vụ tấn công tài sản năng lượng trong nửa đầu 2026. Các nguồn không thống nhất liệu Hormuz đóng hoàn toàn hay hạn chế một phần.
 
-**Vì sao quan trọng:** giá năng lượng quyết định lạm phát và quyết định lãi suất của các ngân hàng trung ương.
+**Vì sao quan trọng:** Giá dầu tiếp tục là kênh chính truyền cú sốc địa chính trị vào lạm phát và chính sách lãi suất toàn cầu, kể cả chi phí nhiên liệu ở Việt Nam.
 
-**Theo dõi tiếp:** lưu lượng Hormuz và số liệu tồn kho Mỹ.
+**Theo dõi tiếp:** Xác minh độc lập các vụ trúng thủy lôi, số liệu tồn kho Mỹ, diễn biến đàm phán Iran-Mỹ.
 
 ## 🟡 Đáng chú ý
-- **OPEC+ hoãn quyết định hạn ngạch 2027** — Hội nghị 29/11 không chốt do bất đồng về năng lực sản xuất (Iraq phản đối); chính sách hiện hành giữ đến Q1/2027, cuộc họp tới 06/06/2027. ([OGJ](https://www.ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes))
-- **BYD bán 493.087 xe NEV tháng 11** — Tăng 3,83% so với cùng kỳ; xe thuần điện kỷ lục 322.520 chiếc. ([CnEVPost](https://cnevpost.com/2026/12/01/byd-nev-sales-nov-2026/))
+- **Khí/LNG châu Âu vào đông với kho dự trữ mỏng nhất thập kỷ** — Theo Bloomberg (01/12), chênh lệch giá châu Âu so với châu Á rộng nhất trong 4 năm, kéo LNG Mỹ về châu Âu; Rystad nói LNG vượt 30 USD/MMBtu, QatarEnergy gia hạn bất khả kháng tới ít nhất hết 12/2026. ([Rystad](https://www.rystadenergy.com/insights/%2430-LNG-meets-the-thinnest-European-storage-of-the-decade))
+- **COP31 Antalya kết thúc không có văn bản bao trùm** — Cập nhật (21–22/11): đây là COP đầu tiên từ 2009 không thông qua văn bản tổng thể; không có điều khoản vận hành về nhiên liệu hóa thạch. Số nước phản đối khác nhau giữa các nguồn. ([Carbon Brief](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya-))
+- **Xe điện châu Âu vượt xe xăng thuần ở quý 3** — Năm thị trường lớn nhất đạt thị phần BEV kỷ lục 27%, đăng ký BEV tăng 66% so với cùng kỳ. ([EV Report](https://theevreport.com/ev-sales-monitor-q3-2026))
 
 ## ⚪ Điểm qua
-- COP31 tại Antalya kết thúc với thoả thuận bị chỉ trích thiếu cam kết rõ về nhiên liệu hoá thạch; COP32 ở Ethiopia. ([Carbon Brief](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya-))
-- Mỹ cấp phép xây dựng lò SMR BWRX-300 đầu tiên cho TVA (tin nền, ngày chưa xác nhận). ([NRC](https://www.nrc.gov/about-nrc/news-releases/2026/26-079))
-- Mỹ thêm kỷ lục 17,1 GW điện sạch trong Q2/2026. ([PV Tech](https://www.pv-tech.org/us-adds-17-1gw-of-clean-power-capacity-in-record-q2-acp-reports/))
+- Có tiêu đề nói NRC cho phép xây lò Natrium của TerraPower, chưa xác nhận ngày và chi tiết. ([PV Tech](https://www.pv-tech.org/tags/nuclear))
+- Không tìm được sự kiện thời tiết cực đoan nào của tháng 12/2026.
