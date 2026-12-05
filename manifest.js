@@ -1,1 +1,1 @@
-window.NEWS_DATES = ["2026-12-05"];
+window.NEWS_DATES = ["2026-12-06", "2026-12-05"];
