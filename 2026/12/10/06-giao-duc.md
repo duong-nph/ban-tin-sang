@@ -1,0 +1,11 @@
+# 🎓 Giáo dục
+
+## 🟡 Đáng chú ý
+- **Sinh viên quốc tế mới vào Mỹ giảm mạnh mùa thu 2026** — Số liệu IIE/Open Doors công bố giữa tháng 11 (nằm ngoài cửa sổ, dùng làm bối cảnh): nhập học mới giảm khoảng 15–18% tuỳ nguồn, tổng số giảm 3–9%; sinh viên Ấn Độ sau đại học giảm 34%. Lý do chính là khó khăn thị thực và hạn chế đi lại; NAFSA ước tính thiệt hại tới 3,4 tỷ USD. ([Inside Higher Ed](https://www.insidehighered.com/news/global/international-students-us/2026/11/16/international-student-enrollment-down-9-fall-2026), [Forbes](https://www.forbes.com/sites/annaesakismith/2026/11/16/new-international-student-enrollment-in-us-plunges-18/))
+- **AI trong trường học Mỹ: Denver ở lại Google, nhiều học khu chặn chatbot** — Denver Public Schools cấm ChatGPT trên thiết bị và Wi-Fi nhà trường từ tháng 1 và hỗ trợ Gemini; Chicago chặn ChatGPT, Claude, Gemini; Houston hợp tác OpenAI dùng ChatGPT Edu. Bắc Carolina yêu cầu chính sách mẫu cấp bang trước 31/12/2026. ([Denver Gazette](https://www.denvergazette.com/2026/12/09/despite-national-trend-denver-districts-wont-leave-google-over-ai/), [Fortune](https://fortune.com/2026/11/21/google-search-ai-overviews-schools-chicago-nyc-los-angeles-miami/))
+- **🇻🇳 Bộ GD&ĐT cho phép địa phương tự quyết số môn kiểm tra chung lớp 5, 9, 12** — Bỏ giới hạn tối đa 3 môn; Hà Nội dự kiến kiểm tra chung Toán và Ngữ văn ngày 18/12/2026 và 27/04/2027 (tin từ 03/12, chưa tìm được bài gốc). ([GDVN](https://giaoduc.net.vn/tu-khoa/hoc-that-thi-that-danh-gia-that-tag128866.gd))
+- **🇻🇳 Đào tạo nhân lực AI được đưa vào chương trình làm việc cấp Chính phủ** — Phó Thủ tướng Lê Tiến Châu làm việc với Bộ trưởng GD&ĐT về chương trình đào tạo nhân lực AI ngày 03/12; Luật Giáo dục có hiệu lực từ 01/01/2026, không còn cấp bằng tốt nghiệp THCS. ([VnEconomy](https://vneconomy.vn/luat-giao-duc-co-hieu-luc-tu-112026-khong-cap-bang-tot-nghiep-trung-hoc-co-so.htm))
+
+## ⚪ Điểm qua
+- Trung Quốc ban hành khung năng lực AI cho học sinh phổ thông ngày 30/11. ([TechPolicy.Press](https://www.techpolicy.press/in-the-us-caution-rules-on-ai-ahead-of-k12-school-year/))
+- Canberra (Úc) đang tham vấn đề xuất cấm AI tạo sinh ở bậc tiểu học. ([TechPolicy.Press](https://www.techpolicy.press/in-the-us-caution-rules-on-ai-ahead-of-k12-school-year/))
