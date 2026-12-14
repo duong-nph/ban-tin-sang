@@ -1,0 +1,9 @@
+# 🎓 Giáo dục
+
+## 🟡 Đáng chú ý
+- **Cập nhật: NYC và Google căng thẳng quanh công cụ AI trong trường học** — Thành phố New York áp lệnh tạm dừng một năm đối với AI tạo sinh dành cho học sinh từ mẫu giáo đến lớp 8 (khoảng 600.000 em) và đã tắt tính năng AI trong Google Search trên thiết bị nhà trường; Google được cho là dọa cắt quyền truy cập tìm kiếm nếu trường chặn công cụ AI. Ngày 10/12, hơn 50 tổ chức giáo dục gửi thư nói chính sách AI K-12 của Google làm xói mòn lòng tin. ([Chalkbeat](https://www.chalkbeat.org/newyork/2026/12/03/nyc-schools-clash-with-google-over-student-ai-tools/) · [Wisevoter](https://wisevoter.com/world/us/2026/12/11/education-groups-google-k12-ai-policy-letter)) — 3–11/12/2026
+- **🇻🇳 Tuyển sinh đại học 2027: các trường phải công bố thông tin trước 31/12/2026** — Theo kế hoạch tại Quyết định 3040/QĐ-BGDĐT, các cơ sở đào tạo công bố thông tin tuyển sinh trên website trước hạn này. Báo chí đưa tin năm 2027 điểm cộng ưu tiên giảm còn 0,5/30 điểm, danh mục dự kiến 11 phương thức xét tuyển (so với 19 của năm 2026), đăng ký nguyện vọng từ 1/7; một số chi tiết còn là dự thảo, cần đối chiếu văn bản chính thức. ([Giáo dục Việt Nam](https://giaoduc.net.vn/truong-dh-phai-cong-bo-thong-tin-tuyen-sinh-nam-2027-truoc-ngay-31122026-post263617.gd) · [Tiền Phong](https://tienphong.vn/tuyen-sinh-dai-hoc-2027-giam-manh-diem-cong-khong-qua-nua-diem-post1893975.tpo))
+
+## ⚪ Điểm qua
+- Số sinh viên quốc tế mới tại Mỹ giảm 18% trong năm học trước theo báo cáo Open Doors (đăng 18/11/2026). ([Fortune](https://fortune.com/2026/11/18/international-students-enrollment-drop-open-doors-trump-colleges-tuition/))
+- Quy định kết thúc "duration of status" với visa du học Mỹ đang bị liên minh các trường đại học kiện; tình trạng vụ kiện chưa xác nhận. ([QS](https://www.qs.com/magazine/articles/when-visa-uncertainty-becomes-an-academic-risk))
