@@ -2,7 +2,7 @@
 *Cập nhật: 06:50 25/12/2026 · Cửa sổ tin: 07:00 24/12 → 07:00 25/12 (giờ VN)*
 
 ## Tin nổi bật
-- **💻 Trump nói sẽ ký đạo luật kiểm soát xuất khẩu chip AI** — Dự luật được Quốc hội Mỹ thông qua nhnhất trí; ông Trump thừa nhận có thể gây rắc rối nhưng vẫn sẽ ký. Trung Quốc gọi đạo luật là "quá đáng" và dọa trả đũa.
+- **💻 Trump nói sẽ ký đạo luật kiểm soát xuất khẩu chip AI** — Dự luật được Quốc hội Mỹ thông qua nhất trí; ông Trump thừa nhận có thể gây rắc rối nhưng vẫn sẽ ký. Trung Quốc gọi đạo luật là "quá đáng" và dọa trả đũa.
 - **⚡ Brent chốt 90,65 USD, giảm 3,5% sau khi Trump nói chưa có kế hoạch đánh Iran** — Chấm dứt đợt tăng 13% trong năm phiên; eo biển Hormuz vẫn gần như đóng.
 - **💰 Dow vượt 50.000 điểm, thỏa thuận ngừng chiến thương mại Mỹ–Trung được gia hạn** — Phố Wall đón rally cuối năm, nhưng kỳ vọng Fed tăng lãi suất tháng 1 vẫn rất cao.
 - **🌍 Lệnh ngừng bắn Giáng sinh ở Ukraine có hiệu lực từ 24/12** — Moscow tuyên bố ngừng bắn tới 26/12 và đe dọa đáp trả nếu bị vi phạm; hai đợt tạm ngừng nữa dự kiến dịp Năm mới và Giáng sinh Chính thống giáo.
